@@ -1,0 +1,9 @@
+solidcraft==0.65.0
+numpy>=1.26
+trimesh>=4.4
+manifold3d>=3.0
+lxml
+networkx
+scipy
+ezdxf>=1.3
+pymupdf>=1.24
